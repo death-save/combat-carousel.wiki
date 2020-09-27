@@ -1,1 +1,1 @@
-[![Patreon](img/Digital-Patreon-Logo_FieryCoral.png)](https://patreon.com/deathsave) / [![Discord](img/Discord-Logo-Color.png)](https://discord.gg/wwH7DQc)
+<a href="https://patreon.com/deathsave"><img src="img/Digital-Patreon-Logo_FieryCoral.png" width="50px" height="50px"></a> / <a href="https://discord.gg/wwH7DQc"><img src="img/Discord-Logo-Color.png" width="50px" height="50px"></a>
