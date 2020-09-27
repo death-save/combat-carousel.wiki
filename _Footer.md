@@ -1,1 +1,1 @@
-<a href="https://patreon.com/deathsave"><img src="img/Digital-Patreon-Wordmark_FieryCoral.png" height="50px"></a> | <a href="https://discord.gg/wwH7DQc"><img src="img/Discord-Logo+Wordmark-Color.png" height="50px"></a>
+<a href="https://patreon.com/deathsave"><img src="img/Digital-Patreon-Wordmark_FieryCoral.png" height="50px"></a> <a href="https://discord.gg/wwH7DQc" style="border-left: solid 1px white"><img src="img/Discord-Logo+Wordmark-Color.png" height="50px"></a>
