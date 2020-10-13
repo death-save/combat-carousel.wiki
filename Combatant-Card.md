@@ -13,9 +13,10 @@
 - Health Value
 
 ### Interactions
-- Click to set as the active turn
-- Double-click to open Actor sheet
-- Hover to see more info and highlight the token on the scene and in the native combat tracker
+- **Click** to select the corresponding token
+- **Double-click** to open Actor sheet
+- **Right-click** to set as the active turn
+- **Hover** to see more info and highlight the token on the scene and in the native combat tracker
 
 ### Other Interactions
 - Hover over a token on the canvas to highlight the related combatant card (if any)
