@@ -4,7 +4,7 @@
 # About
 A Foundry VTT module to display CRPG-style Combatant cards in carousel-like format.
 
-Combat Carousel is currently in `alpha` and is available to **DEATH SAVE** Patrons in the Crit Roller tier or higher. It will be available to all users once it reaches `beta` status (at an as-yet undetermined time).
+Combat Carousel is currently in `alpha` thanks to the support of the **DEATH SAVE** Patrons.
 
 [Release Video - YouTube](https://www.youtube.com/watch?v=tG1rKcG1Oa4)    
 [Release Stream - Twitch](https://www.twitch.tv/videos/754023462?t=0h0m49s)
