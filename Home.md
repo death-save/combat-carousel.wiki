@@ -1,4 +1,6 @@
 # Using the Module
+> Note: some of this info may be inaccurate for Combat Carousel v0.2.x. Updated wiki content is coming soon:tm:
+
 The module is broken up into a number of components that reimagine the Foundry VTT Combat Tracker. Here's a brief description of each of them and their function, with a deeper dive available further down.
 
 The first of these is the [Carousel](Carousel). This is the main component and the heart of Combat Carousel. The **Carousel** contains the **Combatant Cards** and **Combat Controls**.    
@@ -26,18 +28,3 @@ Finally, you can set your desired [Overlay Properties](Property-Overlay-Config) 
 ![Property Overlay Config](img/property-overlay-config.png)    
 
 That's it! If you want to dive deeper into the various components, check out the sections below.
-
-
-
-
-
-
-
-
-## Attribution
-- This module uses the SplideJS library to provide carousel functionality: https://splidejs.com/
-- Carousel icon based on `Horse Carousel` icon by <a href="https://www.flaticon.com/authors/freepik" title="Freepik">Freepik</a> from https://www.flaticon.com/free-icon/horse-carousel_82324
-- - `goblin-face`, `spiked-dragon`, `cowled` icons from https://game-icons.net
-- "Combat Carousel" textmark uses the following fonts: 
-- - `Capture It` by Magique Fonts https://www.dafont.com/capture-it.font 
-- - `Budmo Jiggler` by Typodermic Fonts https://www.dafont.com/budmo.font?text=budmo
