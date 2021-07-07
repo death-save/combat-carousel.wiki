@@ -1,14 +1,3 @@
-![Combat Carousel Logo](img/combat-carousel-fulllogo.png)    
-*It's free to ride, but it might cost your life...*
-
-# About
-A Foundry VTT module to display CRPG-style Combatant cards in carousel-like format.
-
-Combat Carousel is currently in `alpha` thanks to the support of the **DEATH SAVE** Patrons.
-
-[Release Video - YouTube](https://www.youtube.com/watch?v=tG1rKcG1Oa4)    
-[Release Stream - Twitch](https://www.twitch.tv/videos/754023462?t=0h0m49s)
-
 # Using the Module
 The module is broken up into a number of components that reimagine the Foundry VTT Combat Tracker. Here's a brief description of each of them and their function, with a deeper dive available further down.
 
